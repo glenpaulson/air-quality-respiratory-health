@@ -1,0 +1,7 @@
+class_tree,question,same_split_as_sklearn,side,days,mean_residual,newton_by_hand,sklearn_leaf_value
+Good,wind <= 15.95,True,yes,6593,-0.08361,-0.26105,-0.26105
+Good,wind <= 15.95,True,no,5119,0.10768,0.33622,0.33622
+Moderate,wind <= 18.25,True,yes,8192,0.04612,0.132,0.132
+Moderate,wind <= 18.25,True,no,3520,-0.10734,-0.30721,-0.30721
+Unhealthy,temp_mean <= 24.25,True,yes,8837,-0.0271,-0.31847,-0.31847
+Unhealthy,temp_mean <= 24.25,True,no,2875,0.08329,0.9789,0.9789
