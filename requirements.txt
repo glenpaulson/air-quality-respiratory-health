@@ -10,7 +10,7 @@ pandas>=2.3
 numpy>=2.0
 
 # charts and the dataframe table images (eda.py, make_snapshots.py, clustering.py, pca.py,
-# naive_bayes.py, decision_trees.py, regression.py, adaboost.py, gradient_boosting.py)
+# naive_bayes.py, decision_trees.py, regression.py, adaboost.py, gradient_boosting.py, xgboost_model.py)
 matplotlib>=3.9
 seaborn>=0.13
 
@@ -22,3 +22,6 @@ seaborn>=0.13
 # AdaBoostClassifier(estimator=...) needs scikit-learn 1.2 or newer.
 scikit-learn>=1.5
 scipy>=1.14
+
+# XGBoost tab (xgboost_model.py). the script also uses scikit-learn for the split and the metrics
+xgboost>=2.1
