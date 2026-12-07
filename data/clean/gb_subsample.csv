@@ -1,0 +1,4 @@
+subsample,best_trees,validation_log_loss,validation_accuracy_there
+1.0,138,0.6213,0.7049
+0.8,84,0.6224,0.7097
+0.5,108,0.6306,0.7077

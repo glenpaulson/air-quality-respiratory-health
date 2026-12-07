@@ -1,0 +1,11 @@
+feature,gradient_boosting
+is_Summer,0.0119
+is_Winter,0.0132
+is_Spring,0.0161
+is_Fall,0.0511
+precip,0.0695
+temp_range,0.1133
+latitude,0.1345
+wind,0.1808
+longitude,0.1917
+temp_mean,0.2178
